@@ -11,8 +11,20 @@
   <link rel="icon" type="image/png" href="assets/favicon-64.png">
   <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
   <link rel="stylesheet" href="styles.css">
+  <!-- Google Tag Manager -->
+  <script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
+  new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
+  j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
+  'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
+  })(window,document,'script','dataLayer','GTM-PWW7GCZG');</script>
+  <!-- End Google Tag Manager -->
+  <script src="analytics.js" defer></script>
 </head>
 <body>
+  <!-- Google Tag Manager (noscript) -->
+  <noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-PWW7GCZG"
+  height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
+  <!-- End Google Tag Manager (noscript) -->
   <a class="skip" href="#main">Skip to content</a>
 
   <header class="nav">
@@ -28,7 +40,7 @@
         <a href="#faq">FAQ</a>
         <a href="https://github.com/avsabhinav/oatmeal">GitHub</a>
       </nav>
-      <a class="btn btn-small" href="https://github.com/avsabhinav/oatmeal/releases/latest/download/Oatmeal-0.1.2.dmg">Download</a>
+      <a class="btn btn-small" data-download="nav" href="https://github.com/avsabhinav/oatmeal/releases/latest/download/Oatmeal-0.1.2.dmg">Download</a>
     </div>
   </header>
 
@@ -41,7 +53,7 @@
 
         <div class="hero-copy">
           <p class="lede">Notetaker apps are fighting over your mic. Oatmeal only wants it for one thing: a transcript of your call, written on your Mac and saved as a file you own. Nothing is uploaded. There’s no account. It’s free.</p>
-          <a class="btn" href="https://github.com/avsabhinav/oatmeal/releases/latest/download/Oatmeal-0.1.2.dmg">Download for Mac</a>
+          <a class="btn" data-download="hero" href="https://github.com/avsabhinav/oatmeal/releases/latest/download/Oatmeal-0.1.2.dmg">Download for Mac</a>
           <p class="cta-note">Free and open source. Apple Silicon, macOS 14.2 or later.</p>
           <p class="cta-mobile">Oatmeal runs on a Mac. Open this page there to download it.</p>
         </div>
@@ -217,7 +229,7 @@
           <li><s>Upload your audio</s><span>Speech models run on your Mac’s chip, offline.</span></li>
           <li><s>Write summaries for you</s><span>A summary only sees the meeting. You have the context.</span></li>
           <li><s>Charge you every month</s><span>It’s free, and the code is on GitHub.</span></li>
-          <li><s>Track your visit here</s><span>This page has no cookies, analytics or third-party requests.</span></li>
+          <li><s>Keep your notes in the cloud</s><span>Transcripts are Markdown files on your Mac, and you own them.</span></li>
         </ul>
       </div>
     </section>
@@ -320,7 +332,7 @@
         </div>
         <div>
           <h2>Your calls, on your Mac, and nowhere else.</h2>
-          <a class="btn btn-light" href="https://github.com/avsabhinav/oatmeal/releases/latest/download/Oatmeal-0.1.2.dmg">Download for Mac</a>
+          <a class="btn btn-light" data-download="closing" href="https://github.com/avsabhinav/oatmeal/releases/latest/download/Oatmeal-0.1.2.dmg">Download for Mac</a>
           <p class="cta-note">Free and open source. Apple Silicon, macOS 14.2 or later.</p>
         </div>
       </div>
@@ -340,7 +352,7 @@
         <a href="https://github.com/avsabhinav/oatmeal/blob/main/LICENSE">License</a>
         <a href="https://github.com/avsabhinav/oatmeal/blob/main/SECURITY.md">Security</a>
       </nav>
-      <p class="legal">Recording laws vary. You’re responsible for getting consent from everyone on a call before recording it. This page uses no cookies, trackers or third-party requests.</p>
+      <p class="legal">Recording laws vary. You’re responsible for getting consent from everyone on a call before recording it.</p>
     </div>
   </footer>
 

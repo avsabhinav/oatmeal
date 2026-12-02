@@ -1,7 +1,7 @@
 /* Oatmeal landing page.
    Ink comes from the app icon's blue. The product's own floating pill (dark body,
    white glyph, five red waveform bars) is the signature element, drawn in CSS to
-   match FloatingRecordingIndicator.swift. System fonts only: no third-party requests. */
+   match FloatingRecordingIndicator.swift. System fonts only, so the page loads no webfonts. */
 
 :root {
   --ink: #0d2a52;
